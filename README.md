@@ -1,0 +1,2 @@
+# vibetest
+Vibe coding test
